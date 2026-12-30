@@ -296,7 +296,7 @@ $('#ag .x').onclick=()=>$('#ag').close();
 $('#ag form').onsubmit=e=>{e.preventDefault();$('#env').click()};
 $('#env').onclick=e=>{const n=$('#nome').value.trim();if(!n){e.preventDefault();$('#nome').placeholder='Escreva seu nome para continuar';return $('#nome').focus()}
  const g=GENTE[atual.c.length>1?$('[name=c]:checked').value:atual.c[0]];$('#env').href=`https://wa.me/${g.tel}?text=`+encodeURIComponent(`Olá! Aqui é ${n}, gostaria de agendar uma visita: ${atual.n}${atual.b&&!atual.n.includes(atual.b)?` (${atual.b})`:''}, ${$('[name=d]:checked').value}, ${$('[name=p]:checked').value}.`)};
-const LOGO={isabel:'<svg class="lg" viewBox="30 30 670 600" fill="none" stroke="#f0a850" stroke-width="24" role="img" aria-label="Símbolo da Isabel"><path d="M56 610V255L372 55V190M114 348V610M470 512V110L668 230V600H174V335L362 218L460 272M565 348V600"/></svg>',flavia:'<img class="lg" src="logo_flavia_claro.webp" alt="Símbolo da Flávia">'};
+const LOGO={isabel:'<img class="lg" src="logo_isabel.webp" alt="Símbolo da Isabel">',flavia:'<img class="lg" src="logo_flavia_claro.webp" alt="Símbolo da Flávia">'};
 $('#duo').innerHTML=Object.entries(GENTE).map(([k,g])=>`<div class="ct" style="--k:${g.k};--kc:${g.kc};--ac:${g.ac}"><div class="ps">${LOGO[k]}<img src="pose_${k}.webp" alt="${g.n.join(' ')}" loading="lazy"></div><div><h3>${g.n[0]} <b>${g.n[1]}</b></h3><p>${g.cr}<br>${g.t}</p></div><div class="l"><a class="pi" href="https://wa.me/${g.tel}" target="_blank" rel="noopener">WhatsApp${seta}</a><a class="li" href="https://www.instagram.com/${g.ig}/" target="_blank" rel="noopener">Instagram</a></div></div>`).join('');
 
 // ======== PAINEL (demonstração: tudo fica só na memória desta página; no site final, Supabase com login) ========
