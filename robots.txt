@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seuimovelemcanarana.com.br/sitemap.xml
